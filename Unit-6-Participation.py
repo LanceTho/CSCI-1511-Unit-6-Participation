@@ -23,3 +23,5 @@ pet_4 = {
 }
 
 pets: list = [pet_1, pet_2, pet_3, pet_4]
+for pet in pets:
+    print(f"{pet}")
